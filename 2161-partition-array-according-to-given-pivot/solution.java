@@ -1,4 +1,4 @@
-// 5 ms | 159.3 MB
+// 6 ms | 158.5 MB
 class Solution {
     public int[] pivotArray(int[] nums, int pivot) {
         int n = nums.length;
