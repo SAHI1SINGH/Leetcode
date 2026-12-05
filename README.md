@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 117 (Easy: 63, Medium: 46, Hard: 5)
+Solved: 118 (Easy: 63, Medium: 47, Hard: 5)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -79,6 +79,7 @@ Solved: 117 (Easy: 63, Medium: 46, Hard: 5)
 | 783 | [Minimum Distance Between BST Nodes](783-minimum-distance-between-bst-nodes/) | Easy | 2026-12-05 |
 | 3736 | [Minimum Moves to Equal Array Elements III](3736-minimum-moves-to-equal-array-elements-iii/) | Easy | 2026-12-05 |
 | 2914 | [Minimum Number of Changes to Make Binary String Beautiful](2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium | 2026-12-05 |
+| 3512 | [Minimum Operations to Make Array Sum Divisible by K](3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy | 2026-12-05 |
 | 3364 | [Minimum Positive Sum Subarray ](3364-minimum-positive-sum-subarray/) | Easy | 2026-12-05 |
 | 268 | [Missing Number](268-missing-number/) | Easy | 2026-12-05 |
 | 508 | [Most Frequent Subtree Sum](508-most-frequent-subtree-sum/) | Medium | 2026-12-05 |
@@ -121,5 +122,5 @@ Solved: 117 (Easy: 63, Medium: 46, Hard: 5)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-05 |
 | 79 | [Word Search](79-word-search/) | Medium | 2026-12-05 |
 |  | [zigzag-conversion](zigzag-conversion/) | Unknown | 2026-12-05 |
-| 3512 | [Minimum Operations to Make Array Sum Divisible by K](3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy | 2026-12-05 |
+| 2161 | [Partition Array According to Given Pivot](2161-partition-array-according-to-given-pivot/) | Medium | 2026-12-05 |
 <!-- LEETHUB:TABLE:END -->
