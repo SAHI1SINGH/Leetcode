@@ -114,6 +114,7 @@ Solved: 119 (Easy: 64, Medium: 47, Hard: 5)
 | 129 | [Sum Root to Leaf Numbers](129-sum-root-to-leaf-numbers/) | Medium | 2026-12-06 |
 | 101 | [Symmetric Tree](101-symmetric-tree/) | Easy | 2026-12-06 |
 | 414 | [Third Maximum Number](414-third-maximum-number/) | Easy | 2026-12-06 |
+| 3467 | [Transform Array by Parity](3467-transform-array-by-parity/) | Easy | 2026-12-06 |
 | 669 | [Trim a Binary Search Tree](669-trim-a-binary-search-tree/) | Medium | 2026-12-06 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-06 |
 | 653 | [Two Sum IV - Input is a BST](653-two-sum-iv-input-is-a-bst/) | Easy | 2026-12-06 |
@@ -123,5 +124,4 @@ Solved: 119 (Easy: 64, Medium: 47, Hard: 5)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-06 |
 | 79 | [Word Search](79-word-search/) | Medium | 2026-12-06 |
 |  | [zigzag-conversion](zigzag-conversion/) | Unknown | 2026-12-06 |
-| 3467 | [Transform Array by Parity](3467-transform-array-by-parity/) | Easy | 2026-12-06 |
 <!-- LEETHUB:TABLE:END -->
