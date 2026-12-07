@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 120 (Easy: 65, Medium: 47, Hard: 5)
+Solved: 121 (Easy: 66, Medium: 47, Hard: 5)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -49,6 +49,7 @@ Solved: 120 (Easy: 65, Medium: 47, Hard: 5)
 | 513 | [Find Bottom Left Tree Value](513-find-bottom-left-tree-value/) | Medium | 2026-12-07 |
 | 515 | [Find Largest Value in Each Tree Row](515-find-largest-value-in-each-tree-row/) | Medium | 2026-12-07 |
 | 3190 | [Find Minimum Operations to Make All Elements Divisible by Three](3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy | 2026-12-07 |
+| 3731 | [Find Missing Elements](3731-find-missing-elements/) | Easy | 2026-12-07 |
 | 501 | [Find Mode in Binary Search Tree](501-find-mode-in-binary-search-tree/) | Easy | 2026-12-07 |
 | 897 | [Increasing Order Search Tree](897-increasing-order-search-tree/) | Easy | 2026-12-07 |
 | 701 | [Insert into a Binary Search Tree](701-insert-into-a-binary-search-tree/) | Medium | 2026-12-07 |
@@ -124,5 +125,5 @@ Solved: 120 (Easy: 65, Medium: 47, Hard: 5)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-07 |
 | 79 | [Word Search](79-word-search/) | Medium | 2026-12-07 |
 |  | [zigzag-conversion](zigzag-conversion/) | Unknown | 2026-12-07 |
-| 3731 | [Find Missing Elements](3731-find-missing-elements/) | Easy | 2026-12-07 |
+| 2824 | [Count Pairs Whose Sum is Less than Target](2824-count-pairs-whose-sum-is-less-than-target/) | Easy | 2026-12-07 |
 <!-- LEETHUB:TABLE:END -->
