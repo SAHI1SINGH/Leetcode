@@ -33,6 +33,7 @@ Solved: 121 (Easy: 66, Medium: 47, Hard: 5)
 | 108 | [Convert Sorted Array to Binary Search Tree](108-convert-sorted-array-to-binary-search-tree/) | Easy | 2026-12-07 |
 | 1448 | [Count Good Nodes in Binary Tree](1448-count-good-nodes-in-binary-tree/) | Medium | 2026-12-07 |
 | 2265 | [Count Nodes Equal to Average of Subtree](2265-count-nodes-equal-to-average-of-subtree/) | Medium | 2026-12-07 |
+| 2824 | [Count Pairs Whose Sum is Less than Target](2824-count-pairs-whose-sum-is-less-than-target/) | Easy | 2026-12-07 |
 | 993 | [Cousins in Binary Tree](993-cousins-in-binary-tree/) | Easy | 2026-12-07 |
 | 2196 | [Create Binary Tree From Descriptions](2196-create-binary-tree-from-descriptions/) | Medium | 2026-12-07 |
 | 3963 | [Create Grid With Exactly One Path](3963-create-grid-with-exactly-one-path/) | Easy | 2026-12-07 |
@@ -125,5 +126,4 @@ Solved: 121 (Easy: 66, Medium: 47, Hard: 5)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-07 |
 | 79 | [Word Search](79-word-search/) | Medium | 2026-12-07 |
 |  | [zigzag-conversion](zigzag-conversion/) | Unknown | 2026-12-07 |
-| 2824 | [Count Pairs Whose Sum is Less than Target](2824-count-pairs-whose-sum-is-less-than-target/) | Easy | 2026-12-07 |
 <!-- LEETHUB:TABLE:END -->
