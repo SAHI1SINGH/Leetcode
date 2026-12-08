@@ -1,4 +1,4 @@
-// 8 ms | 92.2 MB
+// 7 ms | 92.4 MB
 class Solution {
     public int minimumAverageDifference(int[] nums) {
         int n = nums.length;
