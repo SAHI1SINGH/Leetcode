@@ -1,18 +1,12 @@
-// 5 ms | 44.6 MB
+// 2 ms | 43.2 MB
 class Solution {
     public int reverseDegree(String s) {
-        Map<Character,Integer> map = new HashMap<>();
-        int count=0;
-        for(int i =26;i>=1;i--){
-            map.put((char)('a'+(26-i)),i);
-        }
-         for (int i = 0; i < s.length(); i++) {
+        int count =0;
+        for(int i =0;i<s.length();i++){
             char c = s.charAt(i);
-            if (map.containsKey(c)) {
-                count += map.get(c) * (i + 1);
-            }
+            int value = 'z' - c +1;
+            count+= value *(i+1);
         }
         return count;
-
     }
 }
