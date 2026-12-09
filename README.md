@@ -99,6 +99,7 @@ Solved: 123 (Easy: 67, Medium: 48, Hard: 5)
 | 1028 | [Recover a Tree From Preorder Traversal](1028-recover-a-tree-from-preorder-traversal/) | Hard | 2026-12-09 |
 | 99 | [Recover Binary Search Tree](99-recover-binary-search-tree/) | Medium | 2026-12-09 |
 | 27 | [Remove Element](27-remove-element/) | Easy | 2026-12-09 |
+| 3498 | [Reverse Degree of a String](3498-reverse-degree-of-a-string/) | Easy | 2026-12-09 |
 | 7 | [Reverse Integer](7-reverse-integer/) | Medium | 2026-12-09 |
 | 13 | [Roman to Integer](13-roman-to-integer/) | Easy | 2026-12-09 |
 | 2236 | [Root Equals Sum of Children](2236-root-equals-sum-of-children/) | Easy | 2026-12-09 |
@@ -127,5 +128,4 @@ Solved: 123 (Easy: 67, Medium: 48, Hard: 5)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-09 |
 | 79 | [Word Search](79-word-search/) | Medium | 2026-12-09 |
 |  | [zigzag-conversion](zigzag-conversion/) | Unknown | 2026-12-09 |
-| 3498 | [Reverse Degree of a String](3498-reverse-degree-of-a-string/) | Easy | 2026-12-09 |
 <!-- LEETHUB:TABLE:END -->
