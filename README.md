@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 124 (Easy: 68, Medium: 48, Hard: 5)
+Solved: 125 (Easy: 69, Medium: 48, Hard: 5)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -52,6 +52,7 @@ Solved: 124 (Easy: 68, Medium: 48, Hard: 5)
 | 3190 | [Find Minimum Operations to Make All Elements Divisible by Three](3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy | 2026-12-11 |
 | 3731 | [Find Missing Elements](3731-find-missing-elements/) | Easy | 2026-12-11 |
 | 501 | [Find Mode in Binary Search Tree](501-find-mode-in-binary-search-tree/) | Easy | 2026-12-11 |
+| 2942 | [Find Words Containing Character](2942-find-words-containing-character/) | Easy | 2026-12-11 |
 | 897 | [Increasing Order Search Tree](897-increasing-order-search-tree/) | Easy | 2026-12-11 |
 | 701 | [Insert into a Binary Search Tree](701-insert-into-a-binary-search-tree/) | Medium | 2026-12-11 |
 |  | [integer-to-roman](integer-to-roman/) | Unknown | 2026-12-11 |
@@ -128,5 +129,5 @@ Solved: 124 (Easy: 68, Medium: 48, Hard: 5)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-11 |
 | 79 | [Word Search](79-word-search/) | Medium | 2026-12-11 |
 |  | [zigzag-conversion](zigzag-conversion/) | Unknown | 2026-12-11 |
-| 2942 | [Find Words Containing Character](2942-find-words-containing-character/) | Easy | 2026-12-11 |
+| 3110 | [Score of a String](3110-score-of-a-string/) | Easy | 2026-12-11 |
 <!-- LEETHUB:TABLE:END -->
