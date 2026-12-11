@@ -105,6 +105,7 @@ Solved: 125 (Easy: 69, Medium: 48, Hard: 5)
 | 13 | [Roman to Integer](13-roman-to-integer/) | Easy | 2026-12-11 |
 | 2236 | [Root Equals Sum of Children](2236-root-equals-sum-of-children/) | Easy | 2026-12-11 |
 | 100 | [Same Tree](100-same-tree/) | Easy | 2026-12-11 |
+| 3110 | [Score of a String](3110-score-of-a-string/) | Easy | 2026-12-11 |
 | 700 | [Search in a Binary Search Tree](700-search-in-a-binary-search-tree/) | Easy | 2026-12-11 |
 | 35 | [Search Insert Position](35-search-insert-position/) | Easy | 2026-12-11 |
 | 671 | [Second Minimum Node In a Binary Tree](671-second-minimum-node-in-a-binary-tree/) | Easy | 2026-12-11 |
@@ -129,5 +130,4 @@ Solved: 125 (Easy: 69, Medium: 48, Hard: 5)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-11 |
 | 79 | [Word Search](79-word-search/) | Medium | 2026-12-11 |
 |  | [zigzag-conversion](zigzag-conversion/) | Unknown | 2026-12-11 |
-| 3110 | [Score of a String](3110-score-of-a-string/) | Easy | 2026-12-11 |
 <!-- LEETHUB:TABLE:END -->
