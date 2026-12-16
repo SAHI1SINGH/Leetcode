@@ -1,4 +1,4 @@
-// 7 ms | 46.9 MB
+// 7 ms | 47.2 MB
 class Solution {
     public int minPartitions(String n) {
         int max =0;
