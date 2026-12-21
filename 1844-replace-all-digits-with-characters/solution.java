@@ -1,17 +1,14 @@
-// 1 ms | 42.3 MB
+// 0 ms | 42.5 MB
 class Solution {
     public String replaceDigits(String s) {
-        StringBuilder sb = new StringBuilder();
+        char[] chars = s.toCharArray();
 
-        for(int i =0;i<s.length();i++){
-            if( i %2 ==0)
-                sb.append(s.charAt(i));
-            else{
-                int shift = s.charAt(i)-'0';
-                char ch = (char)(s.charAt(i-1)+shift);
-                sb.append(ch);
-            }
+        // Only odd indices contain digits
+        for (int i = 1; i < chars.length; i += 2) {
+            int shift = chars[i] - '0';
+            chars[i] = (char) (chars[i - 1] + shift);
         }
-        return sb.toString();
+
+        return new String(chars);
     }
 }
