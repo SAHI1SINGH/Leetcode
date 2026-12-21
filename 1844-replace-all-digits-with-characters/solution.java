@@ -1,4 +1,4 @@
-// 1 ms | 42.5 MB
+// 1 ms | 42.3 MB
 class Solution {
     public String replaceDigits(String s) {
         StringBuilder sb = new StringBuilder();
