@@ -103,6 +103,7 @@ Solved: 132 (Easy: 75, Medium: 49, Hard: 5)
 | 1028 | [Recover a Tree From Preorder Traversal](1028-recover-a-tree-from-preorder-traversal/) | Hard | 2026-12-21 |
 | 99 | [Recover Binary Search Tree](99-recover-binary-search-tree/) | Medium | 2026-12-21 |
 | 27 | [Remove Element](27-remove-element/) | Easy | 2026-12-21 |
+| 1844 | [Replace All Digits with Characters](1844-replace-all-digits-with-characters/) | Easy | 2026-12-21 |
 | 3498 | [Reverse Degree of a String](3498-reverse-degree-of-a-string/) | Easy | 2026-12-21 |
 | 7 | [Reverse Integer](7-reverse-integer/) | Medium | 2026-12-21 |
 | 3794 | [Reverse String Prefix](3794-reverse-string-prefix/) | Easy | 2026-12-21 |
@@ -136,5 +137,4 @@ Solved: 132 (Easy: 75, Medium: 49, Hard: 5)
 | 3838 | [Weighted Word Mapping](3838-weighted-word-mapping/) | Easy | 2026-12-21 |
 | 79 | [Word Search](79-word-search/) | Medium | 2026-12-21 |
 |  | [zigzag-conversion](zigzag-conversion/) | Unknown | 2026-12-21 |
-| 1844 | [Replace All Digits with Characters](1844-replace-all-digits-with-characters/) | Easy | 2026-12-21 |
 <!-- LEETHUB:TABLE:END -->
