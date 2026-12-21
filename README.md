@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 131 (Easy: 74, Medium: 49, Hard: 5)
+Solved: 132 (Easy: 75, Medium: 49, Hard: 5)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -59,6 +59,7 @@ Solved: 131 (Easy: 74, Medium: 49, Hard: 5)
 | 701 | [Insert into a Binary Search Tree](701-insert-into-a-binary-search-tree/) | Medium | 2026-12-21 |
 |  | [integer-to-roman](integer-to-roman/) | Unknown | 2026-12-21 |
 | 226 | [Invert Binary Tree](226-invert-binary-tree/) | Easy | 2026-12-21 |
+| 771 | [Jewels and Stones](771-jewels-and-stones/) | Easy | 2026-12-21 |
 | 1431 | [Kids With the Greatest Number of Candies](1431-kids-with-the-greatest-number-of-candies/) | Easy | 2026-12-21 |
 | 230 | [Kth Smallest Element in a BST](230-kth-smallest-element-in-a-bst/) | Medium | 2026-12-21 |
 | 872 | [Leaf-Similar Trees](872-leaf-similar-trees/) | Easy | 2026-12-21 |
@@ -135,5 +136,5 @@ Solved: 131 (Easy: 74, Medium: 49, Hard: 5)
 | 3838 | [Weighted Word Mapping](3838-weighted-word-mapping/) | Easy | 2026-12-21 |
 | 79 | [Word Search](79-word-search/) | Medium | 2026-12-21 |
 |  | [zigzag-conversion](zigzag-conversion/) | Unknown | 2026-12-21 |
-| 771 | [Jewels and Stones](771-jewels-and-stones/) | Easy | 2026-12-21 |
+| 1844 | [Replace All Digits with Characters](1844-replace-all-digits-with-characters/) | Easy | 2026-12-21 |
 <!-- LEETHUB:TABLE:END -->
