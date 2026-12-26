@@ -128,6 +128,7 @@ Solved: 135 (Easy: 77, Medium: 50, Hard: 5)
 | 129 | [Sum Root to Leaf Numbers](129-sum-root-to-leaf-numbers/) | Medium | 2026-12-26 |
 | 101 | [Symmetric Tree](101-symmetric-tree/) | Easy | 2026-12-26 |
 | 414 | [Third Maximum Number](414-third-maximum-number/) | Easy | 2026-12-26 |
+| 3842 | [Toggle Light Bulbs](3842-toggle-light-bulbs/) | Easy | 2026-12-26 |
 | 3467 | [Transform Array by Parity](3467-transform-array-by-parity/) | Easy | 2026-12-26 |
 | 669 | [Trim a Binary Search Tree](669-trim-a-binary-search-tree/) | Medium | 2026-12-26 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-26 |
@@ -139,5 +140,4 @@ Solved: 135 (Easy: 77, Medium: 50, Hard: 5)
 | 3838 | [Weighted Word Mapping](3838-weighted-word-mapping/) | Easy | 2026-12-26 |
 | 79 | [Word Search](79-word-search/) | Medium | 2026-12-26 |
 |  | [zigzag-conversion](zigzag-conversion/) | Unknown | 2026-12-26 |
-| 3842 | [Toggle Light Bulbs](3842-toggle-light-bulbs/) | Easy | 2026-12-26 |
 <!-- LEETHUB:TABLE:END -->
